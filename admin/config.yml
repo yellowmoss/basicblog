@@ -1,5 +1,8 @@
 backend:
-  name: test-repo
+  name: github
+  repo: YOUR_USERNAME/YOUR_REPO
+  branch: main
+  base_url: https://sveltia-cms-auth.YOUR_SUBDOMAIN.workers.dev
 
 media_folder: "media"
 public_folder: "/media"
@@ -16,3 +19,4 @@ collections:
       - { label: "Publish Date", name: "date", widget: "datetime" }
       - { label: "Draft", name: "draft", widget: "boolean", default: false }
       - { label: "Body", name: "body", widget: "markdown" }
+
